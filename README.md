@@ -38,20 +38,18 @@ This dashboard helps identify the safest places for investment, the fastest-grow
 
 
 ### 💡 Key Insights
-## 📈 Chart 1   Global Investment Trends (2015–2022)
+## 📈 Chart 1:    Global Investment Trends (2015–2022)
 
 * **Key Insight:** This chart tracks the "Global Investment Indicator," identifying **2022** as the peak year in the 7-year dataset.
-* **The Baseline (2015–2019):** A period of steady, predictable growth as the world economy maintained a stable pace.
 * **The Dip (2020):** A sharp "V-shape" drop caused by global lockdowns, supply chain freezes, and market uncertainty.
 * **The Recovery & Peak (2021–2022):** A rapid climb as reinvestment in infrastructure and technology pushed 2022 to the **highest point recorded** in this project.
 
 
-## 💎 Chart 2 Top Countries for Investment (GDP - Inflation)
+## 💎 Chart 2:  Top Countries for Investment (GDP - Inflation)
 
 * **Logic & Formula:** I created an "Investment Score" by subtracting **Inflation** from **GDP Growth**. This reveals the "Real Growth"—showing which countries are growing their wealth faster than prices are rising.
 * **Top Performer (Macao SAR):** With a score of **7.392**, Macao leads the list, indicating a high-growth environment with manageable inflation.
 * **High-Potential Emerging Markets:** Countries like **Palau (9.69)** and **Benin (4.02)** show strong investment suitability, where economic expansion significantly outpaces the cost of living.
-* **Stable Gains:** The **Philippines (3.22)** and **Vietnam (3.06)** represent steady investment destinations in the ASEAN region, maintaining a healthy gap between growth and inflation.
 * **Key Conclusion:** High scores in this chart pinpoint "Safe Havens" for capital, where investors can expect real returns on their money.
 
 
@@ -59,8 +57,8 @@ This dashboard helps identify the safest places for investment, the fastest-grow
 
 * **Definition:** The Misery Index is a specialized economic indicator used to measure the level of financial distress felt by the average citizen.
 * **Formula:** I calculated this by adding the **Unemployment Rate + Inflation Rate** for each nation.
-* **Top Insight:** The highest recorded score in this dataset is **107.46**, indicating extreme economic pressure where both joblessness and prices are soaring.
-* **Comparative Analysis:** Scores ranging from **18.44 to 25.31** represent countries experiencing "Moderate to High" distress, where citizens are feeling the squeeze of rising costs despite lower unemployment (or vice-versa).
+* **Top Insight:** The highest recorded score in this dataset is **107.46**, indicating extreme economic pressure where both joblessness and prices are soaring in 2019.
+* **Comparative Analysis:** The 2019 Misery Index hit 107.46 because a few specific countries, like Venezuela, experienced hyperinflation (prices rising by thousands of percent), which mathematically pulled the global average to an extreme high before those numbers stabilized in 2020.
 * **Key Conclusion:** This chart identifies the "Economic Pain Points" of the world, helping to distinguish between wealthy nations and those facing social instability.
 
 ## 🌍 Chart 4: Top 10 Countries by GDP PPP (Global Power)
@@ -79,10 +77,9 @@ This dashboard helps identify the safest places for investment, the fastest-grow
 * **African Growth Engines:** Nations like **Senegal (30.57%)**, **Rwanda (20.98%)**, and **South Sudan (20.39%)** demonstrate the rapid economic scaling occurring across the African continent.
 * **Key Conclusion:** This chart proves that the fastest-growing investment opportunities are currently found in emerging markets and specialized economies rather than mature markets.
 
-## 📉 Chart 6: General Government Net Lending/Borrowing (Fiscal Deficits)
+## 📉 Chart 6: General Government Net Lending/Borrowing 
 
 * **Key Insight:** This visual identifies the "Top 10 Net Borrowers"—nations requiring the most significant external financing to cover their national budgets.
-* **The High-Deficit Leaders:** **Timor-Leste (-423.77)** and **Maldives (-179.71)** show the most extreme borrowing needs, often driven by massive infrastructure investments or recovery from economic shocks.
 * **Developed Economy Stress:** Even major powers like **Italy (-172.68)** and **France (-154.47)** appear on this list, highlighting the high cost of maintaining social services and post-pandemic stimulus programs.
 * **Geopolitical Impact:** **Ukraine (-137.06)** features prominently due to the immense financial strain of the ongoing conflict and the necessity of international aid for survival.
 * **Key Conclusion:** Negative values represent a **Fiscal Deficit**. This chart serves as a "Debt Warning Map," indicating which countries are most vulnerable to rising global interest rates.
